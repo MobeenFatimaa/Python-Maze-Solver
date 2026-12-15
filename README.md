@@ -1,3 +1,9 @@
+## Demo
+
+![Interactive Maze Solver Demo](assets/demo1.gif)
+
+---
+
 # Interactive Python Maze Solver
 
 An interactive Python pathfinding and maze visualization project built with **Pygame**. It lets you generate solvable mazes, compare classic graph search algorithms (**BFS**, **DFS**, and **A\***), edit walls and endpoints on the fly, and explore with an optional **Fog-of-War** mode.
